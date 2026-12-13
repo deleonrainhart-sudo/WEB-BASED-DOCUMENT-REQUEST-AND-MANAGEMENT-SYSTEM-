@@ -1,7 +1,0 @@
-# Real uploads made while testing are private data and should not be committed.
-storage/uploads/ids/*
-storage/uploads/requests/*
-!storage/uploads/ids/.gitkeep
-!storage/uploads/requests/.gitkeep
-.DS_Store
-Thumbs.db
