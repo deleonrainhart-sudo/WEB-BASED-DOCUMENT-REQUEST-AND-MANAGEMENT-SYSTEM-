@@ -1,0 +1,12 @@
+# Front-controller rewrite for XAMPP/Apache (mod_rewrite must be enabled).
+# Every request that is not a real file goes through index.php (see docs/ARCHITECTURE.md).
+RewriteEngine On
+
+# Never serve source code, configuration, SQL files or uploads directly.
+RewriteRule ^(app|config|database|storage|docs)(/|$) - [F,L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [L]
+
+Options -Indexes
